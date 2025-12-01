@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Gyakorlas/Gyakorlas.csproj" />
+  <Project Path="Sikidom/Sikidom.csproj" />
   <Project Path="Szamkitalalando/Szamkitalalando.csproj" />
 </Solution>
