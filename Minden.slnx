@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Gyakorlas/Gyakorlas.csproj" />
+  <Project Path="Szamkitalalando/Szamkitalalando.csproj" />
+</Solution>
